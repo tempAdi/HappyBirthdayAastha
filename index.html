@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday, Aastha 🌙</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <canvas id="starCanvas"></canvas>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-content">
+      <p class="hero-pre reveal-fade" style="--d:0.1s">— today belongs to —</p>
+      <h1 class="hero-name reveal-fade" style="--d:0.35s">Aastha</h1>
+      <div class="hero-divider reveal-fade" style="--d:0.6s">
+        <span class="divider-line"></span>
+        <span class="divider-gem">✦</span>
+        <span class="divider-line"></span>
+      </div>
+      <p class="hero-sub reveal-fade" style="--d:0.85s">wishing you a birthday as beautiful as your soul</p>
+      <button class="scroll-cue reveal-fade" style="--d:1.1s" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+        scroll to celebrate ↓
+      </button>
+    </div>
+    <div class="sparkle-field" id="sparkleField"></div>
+  </section>
+
+  <!-- POLAROIDS -->
+  <div class="polaroid-scatter">
+
+      <div class="polaroid scroll-reveal" style="--rot:-4deg; --delay:0s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="1.jpeg">
+            <span class="ph-emoji">🌸</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">forever blooming ✿</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:3.5deg; --delay:0.3s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="2.jpeg">
+            <span class="ph-emoji">🌙</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">moonlit adventures</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:-2deg; --delay:0.6s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="3.jpeg">
+            <span class="ph-emoji">✨</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">pure magic, always</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:5deg; --delay:0.9s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="4.jpeg">
+            <span class="ph-emoji">🦋</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">wild and free 🦋</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:-6deg; --delay:1.2s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="5.jpeg">
+            <span class="ph-emoji">💜</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">so deeply loved</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:2deg; --delay:1.5s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="6.jpeg">
+            <span class="ph-emoji">🌟</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">you shine brightest</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:-3deg; --delay:1.8s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="7.jpeg">
+            <span class="ph-emoji">🎈</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">cheers to your day ✨</p>
+      </div>
+
+      <div class="polaroid scroll-reveal" style="--rot:4deg; --delay:2.1s">
+        <div class="polaroid-photo">
+          <div class="photo-placeholder">
+            <img src="8.jpeg">
+            <span class="ph-emoji">💫</span>
+            <span class="ph-hint">your photo here</span>
+          </div>
+        </div>
+        <p class="polaroid-caption">making sweet memories</p>
+      </div>
+
+    </div>
+
+  <!-- LETTER -->
+  <section class="letter-section" id="letter">
+    <div class="letter-paper scroll-reveal-letter">
+      <div class="letter-lines-bg"></div>
+      <div class="letter-inner">
+        <p class="letter-date handwrite">June 19, 2026</p>
+        <div class="letter-body">
+          <span class="letter-line handwrite" data-delay="0">Dear Aastha,</span>
+          <span class="letter-line handwrite" data-delay="300">There are people who walk into the world</span>
+          <span class="letter-line handwrite" data-delay="700">and quietly make it so much softer.</span>
+          <span class="letter-line handwrite" data-delay="1100">You are one of those people.</span>
+          <span class="letter-line handwrite letter-gap" data-delay="1600">&nbsp;</span>
+          <span class="letter-line handwrite" data-delay="1900">Your laugh is contagious, your heart is gold,</span>
+          <span class="letter-line handwrite" data-delay="2300">and the way you care for everyone around you</span>
+          <span class="letter-line handwrite" data-delay="2700">is a rare and precious thing.</span>
+          <span class="letter-line handwrite letter-gap" data-delay="3100">&nbsp;</span>
+          <span class="letter-line handwrite" data-delay="3400">On this birthday, I hope the universe</span>
+          <span class="letter-line handwrite" data-delay="3800">gives back even a fraction of the warmth</span>
+          <span class="letter-line handwrite" data-delay="4200">you've given to the world.</span>
+          <span class="letter-line handwrite letter-gap" data-delay="4600">&nbsp;</span>
+          <span class="letter-line handwrite letter-sign" data-delay="5100">With all my love, always. 💜</span>
+        </div>
+        <div class="letter-footer handwrite">— written under the stars, just for you —</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale-section" id="finale">
+    <div class="finale-glow"></div>
+    <div class="confetti-burst" id="confettiBurst"></div>
+    <div class="finale-content scroll-reveal">
+      <p class="finale-label">🎂 happy birthday 🎂</p>
+      <h2 class="finale-name">Aastha</h2>
+      <p class="finale-wish">may every wish you've ever made come true</p>
+      <div class="cake-wrap">
+        <div class="cake-candle-row">
+          <div class="cake-candle"><div class="flame"></div><div class="wick"></div><div class="candle-body"></div></div>
+          <div class="cake-candle" style="--ch:0.3s"><div class="flame"></div><div class="wick"></div><div class="candle-body"></div></div>
+          <div class="cake-candle" style="--ch:0.6s"><div class="flame"></div><div class="wick"></div><div class="candle-body"></div></div>
+        </div>
+        <div class="cake-body">
+          <div class="cake-tier tier-1"><div class="cake-decor">✦ &nbsp; ✦ &nbsp; ✦</div></div>
+          <div class="cake-tier tier-2"><div class="cake-decor">· &nbsp; · &nbsp; ·</div></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
